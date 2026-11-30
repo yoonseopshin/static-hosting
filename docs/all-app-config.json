@@ -17,5 +17,8 @@
     "state": "unified",
     "epoch": 1,
     "probe_percent": 0
+  },
+  "exams": {
+    "kjs": "open"
   }
 }
