@@ -19,6 +19,6 @@
     "probe_percent": 0
   },
   "exams": {
-    "kjs": "open"
+    "kjs": "hidden"
   }
 }
