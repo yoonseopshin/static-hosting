@@ -44,13 +44,6 @@
       "ios_app_store_id": "6814194176"
     },
     {
-      "id": "kpa",
-      "title": "변리사 준비는 변리사 기출문제!",
-      "icon_url": "https://yoonseopshin.github.io/static-hosting/app-icons/kpa-v2.png",
-      "android_package": null,
-      "ios_app_store_id": null
-    },
-    {
       "id": "all",
       "title": "프리미엄 하나로 모든 시험, 올기출!",
       "icon_url": "https://yoonseopshin.github.io/static-hosting/app-icons/all-v1.png",
