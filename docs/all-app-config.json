@@ -20,5 +20,6 @@
   },
   "exams": {
     "kjs": "hidden"
-  }
+  },
+  "study_sync_enabled": true
 }
