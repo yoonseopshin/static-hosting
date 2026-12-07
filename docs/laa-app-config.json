@@ -17,5 +17,6 @@
     "state": "probe",
     "epoch": 2,
     "probe_percent": 100
-  }
+  },
+  "study_sync_enabled": true
 }

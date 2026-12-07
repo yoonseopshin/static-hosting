@@ -13,5 +13,6 @@
   "display_formatted_price": "₩9,900",
   "attribution_notice": "Inspired by KYK",
   "account_link_disabled": false,
-  "premium_trial_enabled": true
+  "premium_trial_enabled": true,
+  "study_sync_enabled": true
 }
