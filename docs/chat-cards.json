@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "cards": [
+    {
+      "id": "all",
+      "title": "올기출",
+      "subtitle": "기출문제 문제은행",
+      "lines": [
+        "공인회계사, 세무사, 감정평가사 등 자격시험 기출을 한 앱에서 풀어요",
+        "전용 앱에서 산 프리미엄을 불러오면 모든 시험이 열려요"
+      ],
+      "thumbnail_url": "https://yoonseopshin.github.io/static-hosting/app-icons/all-v1.png",
+      "button": "스토어에서 보기",
+      "android_url": "https://play.google.com/store/apps/details?id=kr.craftory.quizapp&referrer=utm_source%3Dinapp_chat%26utm_medium%3Dinapp%26utm_campaign%3Dchat_card_all",
+      "ios_url": "https://apps.apple.com/kr/app/id6840249295?pt=126144094&ct=chat_card_all&mt=8",
+      "url": "https://quizapp.craftory.kr/go/all?s=chat",
+      "fallback_text": "여러 자격시험 기출을 한 앱에서 푸는 올기출을 소개합니다.\nhttps://quizapp.craftory.kr/go/all?s=chat"
+    }
+  ]
+}
