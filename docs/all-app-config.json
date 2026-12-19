@@ -19,7 +19,7 @@
     "probe_percent": 0
   },
   "exams": {
-    "kjs": "hidden"
+    "kjs": "hidden", "kla": "open"
   },
   "study_sync_enabled": true
 }
