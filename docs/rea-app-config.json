@@ -13,5 +13,6 @@
   "display_formatted_price": "₩9,900",
   "account_link_disabled": false,
   "premium_trial_enabled": true,
-  "study_sync_enabled": true
+  "study_sync_enabled": true,
+  "all_app_home_card_enabled": true
 }

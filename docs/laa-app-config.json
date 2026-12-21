@@ -18,5 +18,6 @@
     "epoch": 2,
     "probe_percent": 100
   },
-  "study_sync_enabled": true
+  "study_sync_enabled": true,
+  "all_app_home_card_enabled": true
 }
