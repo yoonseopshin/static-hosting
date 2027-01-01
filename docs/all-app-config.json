@@ -19,7 +19,7 @@
     "probe_percent": 0
   },
   "exams": {
-    "kjs": "hidden", "kla": "open", "khm": "open", "kis": "open", "kls": "open", "kmc": "open", "kte": "open", "kfs": "open", "kfb": "open", "kle": "open"
+    "kjs": "hidden", "kla": "open", "khm": "open", "kis": "open", "kls": "open", "kmc": "open", "kte": "open", "kfs": "open", "kfb": "open", "kcu": "open", "kle": "open"
   },
   "study_sync_enabled": true
 }
